@@ -2,7 +2,7 @@
 title: "Blender Bevel Modifier: How to Add It (4.x and 5.x)"
 description: "Add the Bevel modifier in Blender 4.x and 5.x: Width, Segments, Limit Method, and what to fix when the bevel does not show or shades oddly."
 pubDate: 2026-04-27
-updatedDate: 2026-11-23
+updatedDate: 2026-11-30
 author: "Mohamed Saleh Zaied"
 category: how-to
 tags:
@@ -176,4 +176,4 @@ When you export, bake, or hand the file to someone who will not open the stack, 
 
 The usual next modifier is the [Subdivision Surface guide](/learn/how-to-add-subdivision-surface-modifier-blender/). The wider tour is the [Blender modifiers lesson](/learn/blender-modifiers/), and the practice order around it is the [project-first Blender learning roadmap](/learn/best-way-to-learn-blender/).
 
-If Limit Method is the control you keep losing, [an AI assistant for Blender](/blender/) points at it while the panel is open. It never clicks, and it never moves your cursor.
+If Limit Method is the control you keep losing, [an AI assistant for Blender](/blender/) points at it while the panel is open. It never clicks, and it never moves your cursor. When the stuck control is a timeline panel instead, that is [AI help inside Premiere Pro](/premiere-pro/). If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.

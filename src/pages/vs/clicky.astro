@@ -8,6 +8,7 @@ import Layout from '../../layouts/Layout.astro';
 import Nav from '../../components/Nav.astro';
 import Footer from '../../components/Footer.astro';
 import Button from '../../components/Button.astro';
+import NonMacNextStep from '../../components/NonMacNextStep.astro';
 import NonMacWaitlist from '../../components/NonMacWaitlist.astro';
 import { trackedDownloadUrl } from '../../data/config.ts';
 
@@ -55,24 +56,29 @@ const link = 'font-medium text-gray-900 underline underline-offset-2';
           HeyClicky is the app at heyclicky.com, and the open-source project it grew out of is on GitHub.
           This page only says what those sources say, and links each one.
         </p>
-        <NonMacWaitlist
-          id="get-skilly"
-          location="vs_clicky_hero"
-          class="mx-auto mb-5 max-w-[560px] rounded-2xl border border-amber-200/70 bg-white px-5 py-4 shadow-sm"
-        />
-        <p class="mb-4 text-[15px] text-gray-700">15-minute trial, no card. macOS 14.2 or later.</p>
-        <Button
-          data-mac-download
-          href={trackedDownloadUrl('vs', 'vs_clicky_hero', 'clicky')}
-          variant="builders-accent"
-          size="lg"
-          data-ph-event="web_cta_download_clicked"
-          data-ph-prop-location="vs_clicky_hero"
-          data-ph-prop-target-funnel="people"
-          data-ph-prop-cta-text="Download for Mac"
-        >
-          Download for Mac
-        </Button>
+        <div class="mx-auto max-w-[560px] text-left">
+          <div data-mac-download class="text-center">
+            <Button
+              href={trackedDownloadUrl('buyer', 'vs-clicky', 'top')}
+              variant="builders-accent"
+              size="lg"
+              data-ph-event="web_cta_download_clicked"
+              data-ph-prop-location="vs_clicky_top"
+              data-ph-prop-target-funnel="people"
+              data-ph-prop-cta-text="Download for Mac"
+            >
+              Download for Mac
+            </Button>
+            <p class="mt-3 text-[15px] font-semibold text-gray-900">15-minute trial, no card.</p>
+            <p class="mt-1.5 text-[13px] text-gray-500">Mac only, macOS 14.2 or later.</p>
+          </div>
+          <NonMacNextStep location="vs_clicky_nonmac" class="mt-6" />
+          <NonMacWaitlist
+            id="get-skilly"
+            location="vs_clicky_hero"
+            class="mt-4 rounded-2xl border border-amber-200/70 bg-white px-5 py-4 shadow-sm"
+          />
+        </div>
       </div>
     </section>
 
@@ -154,6 +160,34 @@ const link = 'font-medium text-gray-900 underline underline-offset-2';
           </p>
         </div>
 
+        <div class="rounded-2xl border border-amber-200/60 bg-gradient-to-br from-amber-50 to-white p-8 text-center">
+          <h2 class="mb-4 text-2xl font-semibold text-gray-900">Try Skilly on your Mac</h2>
+          <div data-mac-download>
+            <Button
+              href={trackedDownloadUrl('buyer', 'vs-clicky', 'mid')}
+              variant="builders-accent"
+              size="lg"
+              data-ph-event="web_cta_download_clicked"
+              data-ph-prop-location="vs_clicky_mid"
+              data-ph-prop-target-funnel="people"
+              data-ph-prop-cta-text="Download for Mac"
+            >
+              Download for Mac
+            </Button>
+            <p class="mt-3 text-[15px] font-semibold text-gray-900">15-minute trial, no card.</p>
+            <p class="mt-1.5 text-[13px] text-gray-600">Mac only, macOS 14.2 or later.</p>
+          </div>
+          <p class="mt-3 text-[14px] text-gray-600">
+            Source on <a href="https://github.com/tryskilly/skilly" class={link}>github.com/tryskilly/skilly</a>.
+          </p>
+          <NonMacNextStep location="vs_clicky_nonmac" class="mt-6 text-left" />
+          <div class="mt-4">
+            <Button data-waitlist-jump href="#get-skilly" variant="builders-accent" size="lg">
+              Join the waitlist
+            </Button>
+          </div>
+        </div>
+
         <div>
           <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Privacy</h2>
           <p class="mt-3">
@@ -192,33 +226,6 @@ const link = 'font-medium text-gray-900 underline underline-offset-2';
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="mx-auto max-w-site px-6 pb-16">
-      <div class="mx-auto max-w-[680px] rounded-2xl border border-amber-200/60 bg-gradient-to-br from-amber-50 to-white p-10 text-center">
-        <h2 class="mb-3 text-2xl font-semibold text-gray-900 lg:text-3xl">Try Skilly on your Mac</h2>
-        <p class="mb-6 text-gray-600">15-minute trial, no card. Source on <a href="https://github.com/tryskilly/skilly" class={link}>github.com/tryskilly/skilly</a>.</p>
-        <Button
-          data-mac-download
-          href={trackedDownloadUrl('vs', 'vs_clicky', 'clicky')}
-          variant="builders-accent"
-          size="xl"
-          data-ph-event="web_cta_download_clicked"
-          data-ph-prop-location="vs_clicky"
-          data-ph-prop-target-funnel="people"
-          data-ph-prop-cta-text="Download for Mac"
-        >
-          Download for Mac
-        </Button>
-        <Button
-          data-waitlist-jump
-          href="#get-skilly"
-          variant="builders-accent"
-          size="xl"
-        >
-          Join the waitlist
-        </Button>
       </div>
     </section>
 
