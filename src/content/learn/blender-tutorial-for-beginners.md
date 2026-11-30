@@ -2,7 +2,7 @@
 title: "Blender tutorial for beginners (free curriculum)"
 description: "A free, step-by-step Blender curriculum for macOS beginners — 7 lessons from interface basics to lighting and rendering."
 pubDate: 2026-06-29
-updatedDate: 2026-11-02
+updatedDate: 2026-11-30
 author: "Mohamed Saleh Zaied"
 category: tutorial
 tags:
@@ -26,6 +26,8 @@ Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [Skilly]
 3. **[Edit Mode and Mesh Geometry](/learn/blender-edit-mode-and-mesh-geometry/)** — Cross the critical threshold from moving objects to editing their geometry.
 4. **[Core Mesh Editing Tools](/learn/blender-core-mesh-editing-tools/)** — Build real 3D shapes using the five essential mesh editing operations.
 5. **[Modifiers](/learn/blender-modifiers/)** — Apply non-destructive operations that reshape the mesh without permanently changing the underlying geometry.
+
+   The first one most models need is the [Bevel modifier](/learn/how-to-add-bevel-modifier-blender/).
 6. **[Materials and Shading](/learn/blender-materials-and-shading/)** — Give the mesh a surface appearance using the Principled BSDF shader and the Shader Editor.
 7. **[Lighting and Rendering](/learn/blender-lighting-and-rendering/)** — Set up a scene with proper lighting and produce a final rendered image.
 
