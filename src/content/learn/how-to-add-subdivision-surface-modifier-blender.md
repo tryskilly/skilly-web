@@ -2,7 +2,7 @@
 title: "How to add a Subdivision Surface modifier in Blender (5.1)"
 description: "Smooth a low-poly mesh with Subdivision Surface in Blender 5.1. Learn Ctrl+1, Catmull-Clark vs Simple, and practical viewport and render levels."
 pubDate: 2026-04-27
-updatedDate: 2026-08-02
+updatedDate: 2026-11-30
 author: "Mohamed Saleh Zaied"
 category: how-to
 tags:
@@ -109,7 +109,7 @@ Common order for hard-surface work:
 2. Subdivision Surface ← then smooth everything together
 ```
 
-Reversing this (Subdivision first, Bevel second) usually destroys the bevel — by the time you're trying to bevel, the geometry is already curved and the bevel can't find clean edges to work with.
+Reversing this (Subdivision first, [Bevel](/learn/how-to-add-bevel-modifier-blender/) second) usually destroys the bevel — by the time you're trying to bevel, the geometry is already curved and the bevel can't find clean edges to work with.
 
 For organic / character work:
 
