@@ -84,6 +84,8 @@ const peopleComparisonPaths = [
 export function getMarketingVariant(pathname: string): 'people' | 'builders' {
   const isPeople =
     pathname === '/' ||
+    pathname === '/about' ||
+    pathname.startsWith('/about/') ||
     pathname.startsWith('/people') ||
     pathname.startsWith('/checkout-success') ||
     peopleComparisonPaths.some((path) => pathname.startsWith(path));
