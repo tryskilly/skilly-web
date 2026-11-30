@@ -1,0 +1,89 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import Button from '../components/Button.astro';
+import NonMacNextStep from '../components/NonMacNextStep.astro';
+import NonMacWaitlist from '../components/NonMacWaitlist.astro';
+import { BROWSER_EXTENSIONS, trackedDownloadUrl } from '../data/config.ts';
+import { betaTier } from '../data/tiers.ts';
+
+const downloadHref = trackedDownloadUrl('about', 'about_top', 'download');
+const [chrome, edge, firefox] = BROWSER_EXTENSIONS;
+
+const title = 'About Skilly: the voice AI tutor for Mac';
+const description =
+  'Skilly answers out loud in the app you are using and points at the control. It never clicks. Mac app for macOS 14.2 or later, plus Chrome, Edge, and Firefox.';
+---
+
+<Layout title={title} description={description} productLine="people" funnelStage="awareness">
+  <Nav />
+  <main class="overflow-x-clip bg-[#fffaf6] text-[#231d1a]">
+    <article class="mx-auto max-w-[760px] px-6 pb-20 pt-16 sm:pt-20">
+      <p class="font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#ff6f3f]">About</p>
+      <h1 class="mt-4 text-[40px] font-bold leading-[1.05] tracking-[-0.045em] text-[#2a2421] sm:text-[52px]">
+        About Skilly
+      </h1>
+      <p class="mt-5 text-[18px] leading-[1.65] text-[#5f534d]">
+        Stuck on a button? Ask. Skilly answers your question out loud in the app you're in and points at the exact control to use. It never clicks. You still press the button.
+      </p>
+
+      <div class="mt-8" data-mac-download>
+        <Button
+          href={downloadHref}
+          variant="people-primary"
+          size="lg"
+          data-ph-event="web_cta_download_clicked"
+          data-ph-prop-location="about_top"
+          data-ph-prop-target-funnel="people"
+        >
+          Download for Mac
+        </Button>
+        <p class="mt-3 text-[14px] font-semibold leading-[1.5] text-[#2a2421]">15-minute trial, no card.</p>
+        <p class="mt-1.5 text-[13px] leading-[1.5] text-[#7c6d67]">
+          <a href="#get-skilly" class="underline underline-offset-2 decoration-dashed decoration-[#d9c7be] hover:text-[#2a2421]">Mac only, macOS 14.2 or later</a>
+        </p>
+      </div>
+      <NonMacNextStep location="about_top" class="mt-8 max-w-[470px]" />
+      <NonMacWaitlist
+        id="get-skilly"
+        location="about_top"
+        class="mt-4 max-w-[520px] rounded-[18px] border border-[#f1e0d7] bg-white/90 px-5 py-4 shadow-[0_8px_24px_rgba(91,57,38,0.05)]"
+      />
+
+      <section class="mt-12" aria-labelledby="where-skilly-runs">
+        <h2 id="where-skilly-runs" class="text-[24px] font-bold tracking-[-0.03em] text-[#2a2421]">Where it runs</h2>
+        <p class="mt-3 text-[16px] leading-[1.65] text-[#5f534d]">
+          Skilly for Mac needs macOS 14.2 or later. The same voice-and-pointer help is in the browser extensions for <a href={chrome.href} class="font-medium text-[#2a2421] underline underline-offset-2" target="_blank" rel="noopener noreferrer">{chrome.name}</a>, <a href={edge.href} class="font-medium text-[#2a2421] underline underline-offset-2" target="_blank" rel="noopener noreferrer">{edge.name}</a>, and <a href={firefox.href} class="font-medium text-[#2a2421] underline underline-offset-2" target="_blank" rel="noopener noreferrer">{firefox.name}</a>.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="skilly-skills">
+        <h2 id="skilly-skills" class="text-[24px] font-bold tracking-[-0.03em] text-[#2a2421]">Skills that ship with it</h2>
+        <p class="mt-3 text-[16px] leading-[1.65] text-[#5f534d]">
+          Bundled skills: <a href="/blender/" class="font-medium text-[#2a2421] underline underline-offset-2">Blender</a>, <a href="/premiere-pro/" class="font-medium text-[#2a2421] underline underline-offset-2">Premiere Pro</a>, <a href="/davinci-resolve/" class="font-medium text-[#2a2421] underline underline-offset-2">DaVinci Resolve</a>, <a href="/after-effects/" class="font-medium text-[#2a2421] underline underline-offset-2">After Effects</a>, and <a href="/figma/" class="font-medium text-[#2a2421] underline underline-offset-2">Figma</a>. Houdini is coming soon.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="skilly-pricing">
+        <h2 id="skilly-pricing" class="text-[24px] font-bold tracking-[-0.03em] text-[#2a2421]">Pricing</h2>
+        <p class="mt-3 text-[16px] leading-[1.65] text-[#5f534d]">
+          Start with a 15-minute trial. No card. Then hosted Skilly is {betaTier.price} a month and includes 3 hours, or bring your own OpenAI key at $5 a month plus your OpenAI usage.
+          The breakdown is on the <a href="/pricing/" class="font-medium text-[#2a2421] underline underline-offset-2">pricing page</a>.
+        </p>
+      </section>
+
+      <section class="mt-10" aria-labelledby="find-skilly">
+        <h2 id="find-skilly" class="text-[24px] font-bold tracking-[-0.03em] text-[#2a2421]">Find Skilly</h2>
+        <p class="mt-3 text-[16px] leading-[1.65] text-[#5f534d]">
+          The Mac app's code is on <a href="https://github.com/tryskilly/skilly" class="font-medium text-[#2a2421] underline underline-offset-2" target="_blank" rel="noopener noreferrer">GitHub</a>.
+          Short updates are on X at <a href="https://x.com/tryskilly" class="font-medium text-[#2a2421] underline underline-offset-2" target="_blank" rel="noopener noreferrer">@tryskilly</a>.
+        </p>
+        <p class="mt-4 text-[15px] leading-[1.65] text-[#7c6d67]">
+          Skilly at tryskilly.app isn't affiliated with other products or sites that share the Skilly name.
+        </p>
+      </section>
+    </article>
+  </main>
+  <Footer />
+</Layout>

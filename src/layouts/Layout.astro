@@ -37,9 +37,8 @@ const isPrimaryProductPage = Astro.url.pathname === '/'
   || Astro.url.pathname === '/builders/';
 
 // Schema.org structured data — applies to every page via Layout.astro.
-// Per the final launch audit (docs/2026-04-16-final-launch-audit.md), these
-// are the two sitewide schemas Skilly needs for AI citation + Google Rich
-// Results. Page-specific schemas (FAQPage, HowTo, etc.) are injected by
+// Organization and WebSite are sitewide. WebSite has no SearchAction.
+// Page-specific schemas (FAQPage, HowTo, etc.) are injected by
 // individual pages via the <slot name="head" /> hook below.
 const organizationSchema = {
   '@context': 'https://schema.org',
@@ -51,10 +50,22 @@ const organizationSchema = {
   logo: `${siteUrl}/skilly-mark.png`,
   sameAs: [
     'https://x.com/tryskilly',
+    'https://github.com/tryskilly',
     'https://github.com/tryskilly/skilly',
     'https://discord.gg/NbRVfUtwfn',
   ],
   description: 'Skilly is a voice-first AI tutor for Mac users and web builders. It sees the screen, hears your voice, answers out loud, and points at exactly what to click.',
+};
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${siteUrl}/#website`,
+  name: 'Skilly',
+  alternateName: ['Skilly AI', 'Skilly for Mac', 'tryskilly'],
+  url: `${siteUrl}/`,
+  publisher: { '@id': `${siteUrl}/#organization` },
+  inLanguage: 'en',
 };
 
 const buildersOffers = [
@@ -159,13 +170,15 @@ const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-J90EDSX
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@tryskilly" />
     <meta name="twitter:url" content={canonical} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImageUrl} />
 
-    <!-- Schema.org — Organization (sitewide) -->
+    <!-- Schema.org — Organization and WebSite (sitewide) -->
     <script type="application/ld+json" is:inline set:html={JSON.stringify(organizationSchema)} />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(websiteSchema)} />
 
     <!-- Product-aware schema: do not describe Builders pages as the macOS app. -->
     {softwareApplicationSchema && (
