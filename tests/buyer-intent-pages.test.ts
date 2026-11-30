@@ -3,7 +3,9 @@ import { readFileSync } from 'node:fs';
 import { appBuyerPages, planLines } from '../src/data/appBuyer.ts';
 
 const root = new URL('../', import.meta.url);
-const clicky = readFileSync(new URL('src/pages/vs/clicky.astro', root), 'utf8');
+const read = (path: string) => readFileSync(new URL(path, root), 'utf8');
+const clicky = read('src/pages/vs/clicky.astro');
+const appLanding = read('src/components/AppLanding.astro');
 
 describe('buyer-intent app landers', () => {
   test('keeps titles and metas inside the snippet limits', () => {
@@ -101,5 +103,56 @@ describe('clicky alternative page', () => {
     expect(clicky).toContain('15-minute trial, no card');
     expect(clicky).toContain('Bring your own OpenAI key: $5/month plus your OpenAI usage.');
     expect(clicky).toContain('It never clicks, and it never moves your cursor.');
+  });
+
+  test('puts the Mac download above the fold and after the answer', () => {
+    const topAt = clicky.indexOf('data-ph-prop-location="vs_clicky_top"');
+    const answerAt = clicky.indexOf('What happens when you ask');
+    const midAt = clicky.indexOf('data-ph-prop-location="vs_clicky_mid"');
+    expect(topAt).toBeGreaterThan(-1);
+    expect(answerAt).toBeGreaterThan(topAt);
+    expect(midAt).toBeGreaterThan(answerAt);
+    expect(clicky).toContain("trackedDownloadUrl('buyer', 'vs-clicky', 'top')");
+    expect(clicky).toContain("trackedDownloadUrl('buyer', 'vs-clicky', 'mid')");
+    expect(clicky).toContain('Mac only, macOS 14.2 or later.');
+    expect(clicky.match(/location="vs_clicky_nonmac"/g)).toHaveLength(2);
+    expect(clicky).toContain('<NonMacNextStep');
+    expect(clicky).toContain('id="get-skilly"');
+    expect(clicky.indexOf('15-minute trial, no card.')).toBeGreaterThan(topAt);
+  });
+});
+
+describe('premiere pro buyer CTAs', () => {
+  test('puts a distinguishable top and mid download on the Premiere page only', () => {
+    const topAt = appLanding.indexOf('data-ph-prop-location="app_premiere-pro_top"');
+    const momentAt = appLanding.indexOf('{buyer.moment}');
+    const midAt = appLanding.indexOf('data-ph-prop-location="app_premiere-pro_mid"');
+    expect(topAt).toBeGreaterThan(-1);
+    expect(momentAt).toBeGreaterThan(topAt);
+    expect(midAt).toBeGreaterThan(momentAt);
+    expect(appLanding).toContain("trackedDownloadUrl('buyer', 'premiere-pro', 'top')");
+    expect(appLanding).toContain("trackedDownloadUrl('buyer', 'premiere-pro', 'mid')");
+    expect(appLanding).toContain('Mac only, macOS 14.2 or later.');
+    expect(appLanding.match(/location="app_premiere-pro_nonmac"/g)).toHaveLength(2);
+    expect(appLanding).toContain('slug === \'premiere-pro\'');
+    expect(appLanding).toContain('{!premiereCtas && (');
+  });
+});
+
+describe('buyer page internal links', () => {
+  test('links each buyer page once from the three guides', () => {
+    const guides = [
+      'src/content/learn/chatgpt-screen-sharing-mac.md',
+      'src/content/learn/ai-tutor-that-sees-your-screen.md',
+      'src/content/learn/how-to-add-bevel-modifier-blender.md',
+    ];
+    for (const guide of guides) {
+      const source = read(guide);
+      expect(source.match(/\]\(\/premiere-pro\/\)/g), guide).toHaveLength(1);
+      expect(source.match(/\]\(\/vs\/clicky\/\)/g), guide).toHaveLength(1);
+    }
+    const bevel = read('src/content/learn/how-to-add-bevel-modifier-blender.md');
+    expect(bevel).toContain('[AI help inside Premiere Pro](/premiere-pro/)');
+    expect(bevel).toContain('[a Clicky alternative](/vs/clicky/)');
   });
 });
