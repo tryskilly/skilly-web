@@ -9,9 +9,14 @@ interface Props {
   location: string;
   tone?: 'light' | 'brand';
   class?: string;
+  /**
+   * Secondary /demo/ link under the store buttons (Windows/Linux desktop only).
+   * Passed through as web_demo_clicked location. Omit on every other call site.
+   */
+  demoLocation?: string;
 }
 
-const { location, tone = 'light', class: className = '' } = Astro.props;
+const { location, tone = 'light', class: className = '', demoLocation } = Astro.props;
 const brand = tone === 'brand';
 const linkClass = brand
   ? 'inline-flex items-center justify-center rounded-[12px] bg-white px-4 py-2.5 text-[14px] font-semibold text-[#ff6f3f] shadow-sm transition hover:bg-white/90'
@@ -40,6 +45,21 @@ const linkClass = brand
       </a>
     ))}
   </div>
+  {demoLocation && (
+    <p class:list={['mt-3 text-[13px] leading-[1.45]', brand ? 'text-white/80' : 'text-[#7c6d67]']}>
+      <a
+        href="/demo/"
+        data-ph-event="web_demo_clicked"
+        data-ph-prop-location={demoLocation}
+        class:list={[
+          'underline underline-offset-2 decoration-dashed',
+          brand ? 'decoration-white/40 hover:text-white' : 'decoration-[#d9c7be] hover:text-[#2a2421]',
+        ]}
+      >
+        Try the browser demo
+      </a>
+    </p>
+  )}
 </div>
 
 <div data-nonmac-mobile class:list={['w-full text-left', className]}>
