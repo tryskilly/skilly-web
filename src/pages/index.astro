@@ -245,6 +245,7 @@ const faqSchema = {
             Skilly for Mac listens to your question, replies in voice, and guides you through the app you’re using—without forcing you to search tutorials.
           </p>
 
+          <div class="people-hero-offers">
           <div class="people-hero-actions mt-8 flex flex-wrap gap-3" data-mac-download>
             <a
               data-mac-download
@@ -262,10 +263,10 @@ const faqSchema = {
           <p data-mac-download class="mt-1.5 max-w-[470px] text-[13px] leading-[1.5] text-[#7c6d67]">
             <a href="#get-skilly" class="underline underline-offset-2 decoration-dashed decoration-[#d9c7be] hover:text-[#2a2421]">Mac only, macOS 14.2 or later</a>
           </p>
-          <p class="mt-1.5 max-w-[470px] text-[13px] leading-[1.5] text-[#7c6d67]">
+          <p class="people-hero-install mt-1.5 max-w-[470px] text-[13px] leading-[1.5] text-[#7c6d67]">
             <a href="/download/" class="underline underline-offset-2 decoration-dashed decoration-[#d9c7be] hover:text-[#2a2421]">How to install Skilly</a>
           </p>
-          <NonMacNextStep location="people_hero_nonmac" class="mt-8 max-w-[470px]" />
+          <NonMacNextStep location="people_hero_nonmac" demoLocation="people_hero_nonmac_demo" class="mt-8 max-w-[470px]" />
           <NonMacWaitlist
             id="get-skilly"
             location="people_hero"
@@ -275,6 +276,7 @@ const faqSchema = {
               <span data-wl-os="windows">Want the full desktop app on Windows? Join the waitlist.</span><span data-wl-os="linux">Want the full desktop app on Linux? Join the waitlist.</span><span data-wl-os="mobile">Want Skilly on your phone? Join the waitlist.</span>
             </p>
           </NonMacWaitlist>
+          </div>
           <div class="mt-5">
             <HeroShort />
           </div>
@@ -655,6 +657,32 @@ const faqSchema = {
   <VideoModal />
   <SkillyWebWidget />
 
+  <style is:global>
+    /* Mac, phones, and crawlers keep source order (display:contents).
+       Windows and Linux desktop pull the extension block above the install link. */
+    .people-hero-offers {
+      display: contents;
+    }
+    html[data-visitor-os='windows'] .people-hero-offers,
+    html[data-visitor-os='linux'] .people-hero-offers {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+    }
+    html[data-visitor-os='windows'] .people-hero-offers [data-nonmac-browser],
+    html[data-visitor-os='linux'] .people-hero-offers [data-nonmac-browser] {
+      order: -1;
+    }
+    html[data-visitor-os='windows'] .people-hero-offers .people-hero-install,
+    html[data-visitor-os='linux'] .people-hero-offers .people-hero-install {
+      order: 1;
+    }
+    html[data-visitor-os='windows'] .people-hero-offers [data-nonmac-waitlist],
+    html[data-visitor-os='linux'] .people-hero-offers [data-nonmac-waitlist] {
+      order: 2;
+    }
+  </style>
   <style>
     .device-shell::after {
       content: '';
