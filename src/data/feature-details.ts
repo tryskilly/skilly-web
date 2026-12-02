@@ -77,7 +77,7 @@ export const detailedFeatures: FeatureDetail[] = [
     headline: 'Sees all your monitors',
     oneLiner: 'Screen-aware across every connected display — no matter where you dragged the Blender viewport.',
     body: 'Skilly captures every monitor the moment you ask a question, filters out its own windows, and sends the correct one to the model based on where your cursor is.',
-    technicalProof: 'ScreenCaptureKit on macOS 14.2+. Displays are sorted by cursor position so the active screen is evaluated first. Skilly\'s own overlay windows are filtered out of every capture.',
+    technicalProof: 'ScreenCaptureKit on macOS 14.2 or later. Displays are sorted by cursor position so the active screen is evaluated first. Skilly\'s own overlay windows are filtered out of every capture.',
     keywords: ['multi-monitor', 'screen capture', 'screencapturekit'],
   },
   {
