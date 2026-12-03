@@ -5,6 +5,7 @@ import { join } from 'node:path';
 const root = join(import.meta.dir, '..');
 const demoPage = readFileSync(join(root, 'src/pages/demo.astro'), 'utf8');
 const layout = readFileSync(join(root, 'src/layouts/Layout.astro'), 'utf8');
+const widget = readFileSync(join(root, 'src/components/SkillyWebWidget.astro'), 'utf8');
 
 describe('public browser demo', () => {
   test('ships a no-install voice demo with concrete pointable tasks', () => {
@@ -34,5 +35,16 @@ describe('public browser demo', () => {
     expect(demoPage).toContain("setStartState(sessionWasActive ? 'Start another demo' : 'Start voice demo')");
     expect(demoPage).not.toContain('transcript:');
     expect(demoPage).not.toContain("window.Skilly.start(question);\n            setStartState('Stop voice demo')");
+  });
+});
+
+describe('sitewide launcher label', () => {
+  test('keeps the long label on desktop and the short label on phones', () => {
+    expect(widget).toContain("script.dataset.skillyLauncher = 'Ask Skilly anything'");
+    expect(widget).toContain("var SHORT_LABEL = 'Ask Skilly'");
+    expect(widget).toContain("narrow ? SHORT_LABEL : LONG_LABEL");
+    expect(widget).toContain('max-width: 480px');
+    expect(widget).toContain('transform: translateX(-50%)');
+    expect(widget).not.toContain('display: none');
   });
 });

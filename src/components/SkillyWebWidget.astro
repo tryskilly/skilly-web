@@ -18,8 +18,9 @@ const SKILLY_WEB_CORE_URL = import.meta.env.PUBLIC_SKILLY_WEB_CORE_URL || 'https
     body {
       padding-bottom: 88px;
     }
+    /* The short label sits above the button and hangs a little to its left. */
     body [data-learn-sticky-cta] {
-      right: 84px;
+      right: 108px;
     }
   }
 
@@ -48,11 +49,18 @@ const SKILLY_WEB_CORE_URL = import.meta.env.PUBLIC_SKILLY_WEB_CORE_URL || 'https
     }
   }
 
-  /* Narrow screens: icon only. The full label covers pricing and download
-     buttons that sit in the bottom corner. The button keeps its name. */
+  /* Phones: show the short label above the button so it stays off hero,
+     pricing, download, and Figma buttons and off the learn sticky bar. */
   @media (max-width: 480px) {
-    .skilly-launcher-shell .skilly-launcher-label {
-      display: none;
+    .skilly-launcher-shell .skilly-launcher-label,
+    .skilly-launcher-shell:hover .skilly-launcher-label,
+    .skilly-launcher-shell:focus-within .skilly-launcher-label {
+      display: block;
+      right: auto;
+      left: 50%;
+      bottom: 64px;
+      max-width: none;
+      transform: translateX(-50%);
     }
   }
 </style>
@@ -70,15 +78,47 @@ const SKILLY_WEB_CORE_URL = import.meta.env.PUBLIC_SKILLY_WEB_CORE_URL || 'https
   (function () {
     // The launcher label lives in the widget's open shadow root, so a page
     // stylesheet cannot reach it. Copy the local override in once it mounts.
+    var LONG_LABEL = 'Ask Skilly anything';
+    var SHORT_LABEL = 'Ask Skilly';
+    var labelWatch = null;
+
+    function syncLauncherLabel() {
+      var widget = document.querySelector('[data-skilly-widget]');
+      if (!widget || !widget.shadowRoot) return;
+      var label = widget.shadowRoot.querySelector('.skilly-launcher-label');
+      var button = widget.shadowRoot.querySelector('.skilly-launcher');
+      if (!label) return;
+      var narrow = window.matchMedia('(max-width: 480px)').matches;
+      var next = narrow ? SHORT_LABEL : LONG_LABEL;
+      if (label.textContent !== LONG_LABEL && label.textContent !== SHORT_LABEL) return;
+      if (label.textContent === next) return;
+      label.textContent = next;
+      if (button) {
+        var name = button.getAttribute('aria-label');
+        if (name === LONG_LABEL || name === SHORT_LABEL) button.setAttribute('aria-label', next);
+      }
+    }
+
+    function watchLauncherLabel() {
+      var widget = document.querySelector('[data-skilly-widget]');
+      var label = widget && widget.shadowRoot && widget.shadowRoot.querySelector('.skilly-launcher-label');
+      if (!label || labelWatch) return;
+      labelWatch = new MutationObserver(syncLauncherLabel);
+      labelWatch.observe(label, { childList: true, characterData: true, subtree: true });
+      syncLauncherLabel();
+    }
+
     function installLauncherLabelOverride() {
       var widget = document.querySelector('[data-skilly-widget]');
       var source = document.getElementById('skilly-launcher-label-override');
       if (!widget || !widget.shadowRoot || !source) return false;
-      if (widget.shadowRoot.getElementById('skilly-launcher-label-override')) return true;
-      var style = document.createElement('style');
-      style.id = 'skilly-launcher-label-override';
-      style.textContent = source.textContent;
-      widget.shadowRoot.appendChild(style);
+      if (!widget.shadowRoot.getElementById('skilly-launcher-label-override')) {
+        var style = document.createElement('style');
+        style.id = 'skilly-launcher-label-override';
+        style.textContent = source.textContent;
+        widget.shadowRoot.appendChild(style);
+      }
+      watchLauncherLabel();
       return true;
     }
 
@@ -106,5 +146,6 @@ const SKILLY_WEB_CORE_URL = import.meta.env.PUBLIC_SKILLY_WEB_CORE_URL || 'https
     });
     document.head.appendChild(script);
     if (installLauncherLabelOverride()) observer.disconnect();
+    window.matchMedia('(max-width: 480px)').addEventListener('change', syncLauncherLabel);
   })();
 </script>
