@@ -4,11 +4,13 @@ import { join } from 'node:path';
 
 const root = join(import.meta.dir, '..');
 const demoPage = readFileSync(join(root, 'src/pages/demo.astro'), 'utf8');
+const layout = readFileSync(join(root, 'src/layouts/Layout.astro'), 'utf8');
 
 describe('public browser demo', () => {
   test('ships a no-install voice demo with concrete pointable tasks', () => {
     expect(demoPage).toContain('Try Skilly in your browser');
-    expect(demoPage).toContain('<SkillyWebWidget />');
+    expect(demoPage).not.toContain('SkillyWebWidget');
+    expect(layout.match(/<SkillyWebWidget \/>/g)).toEqual(['<SkillyWebWidget />']);
     expect(demoPage).toContain("id: 'connect-data'");
     expect(demoPage).toContain("id: 'create-workspace'");
     expect(demoPage).toContain("id: 'invite-teammate'");

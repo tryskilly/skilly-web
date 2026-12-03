@@ -2,6 +2,7 @@
 // src/layouts/Layout.astro
 import '../styles/globals.css';
 import VisitorOsScript from '../components/VisitorOsScript.astro';
+import SkillyWebWidget from '../components/SkillyWebWidget.astro';
 import { BROWSER_EXTENSIONS, POSTHOG_HOST, POSTHOG_KEY } from '../data/config.ts';
 
 interface Props {
@@ -297,7 +298,7 @@ const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-J90EDSX
       })();
     </script>
   </head>
-  <body class="bg-gray-50 text-gray-900 font-sans antialiased overflow-x-hidden" data-product-line={productLine} data-funnel-stage={funnelStage}>
+  <body class="bg-gray-50 text-gray-900 font-sans antialiased overflow-x-hidden" data-product-line={productLine} data-funnel-stage={funnelStage} data-home={Astro.url.pathname === '/' ? 'true' : undefined}>
     <div class="grain" aria-hidden="true"></div>
     <slot />
 
@@ -307,5 +308,6 @@ const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID || 'G-J90EDSX
     <script>
       import '../scripts/webmcp.ts';
     </script>
+    <SkillyWebWidget />
   </body>
 </html>

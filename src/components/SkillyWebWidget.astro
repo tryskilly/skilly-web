@@ -8,6 +8,55 @@ const SKILLY_WEB_CDN_URL = import.meta.env.PUBLIC_SKILLY_WEB_CDN_URL || 'https:/
 const SKILLY_WEB_CORE_URL = import.meta.env.PUBLIC_SKILLY_WEB_CORE_URL || 'https://cdn.tryskilly.app/web/v1.0.0/skilly_core_web_sdk.js';
 ---
 
+<style is:inline id="skilly-launcher-label-override">
+  /* Light DOM: keep the learn sticky CTA and the end of the page clear of the
+     corner launcher. Shadow rules below are copied into the widget root. */
+  body [data-learn-sticky-cta] {
+    right: 240px;
+  }
+  @media (max-width: 480px) {
+    body {
+      padding-bottom: 88px;
+    }
+    body [data-learn-sticky-cta] {
+      right: 84px;
+    }
+  }
+
+  /* Always show the launcher label. The CDN hides it until hover or focus
+     (opacity, visibility, and translateX). */
+  .skilly-launcher-shell .skilly-launcher-label {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+  }
+
+  /* Homepage: the hero pointer sits in the bottom-right card, and the demo
+     player sits in the bottom-left. Keep the launcher in the gap between them,
+     with the label above the button. */
+  @media (min-width: 1024px) {
+    :host-context(body[data-home='true']) .skilly-launcher-shell {
+      right: auto;
+      left: 27%;
+      bottom: 24px;
+    }
+    :host-context(body[data-home='true']) .skilly-launcher-shell .skilly-launcher-label {
+      right: auto;
+      left: 50%;
+      bottom: 68px;
+      transform: translateX(-50%);
+    }
+  }
+
+  /* Narrow screens: icon only. The full label covers pricing and download
+     buttons that sit in the bottom corner. The button keeps its name. */
+  @media (max-width: 480px) {
+    .skilly-launcher-shell .skilly-launcher-label {
+      display: none;
+    }
+  }
+</style>
+
 <script
   is:inline
   define:vars={{
@@ -19,6 +68,20 @@ const SKILLY_WEB_CORE_URL = import.meta.env.PUBLIC_SKILLY_WEB_CORE_URL || 'https
   }}
 >
   (function () {
+    // The launcher label lives in the widget's open shadow root, so a page
+    // stylesheet cannot reach it. Copy the local override in once it mounts.
+    function installLauncherLabelOverride() {
+      var widget = document.querySelector('[data-skilly-widget]');
+      var source = document.getElementById('skilly-launcher-label-override');
+      if (!widget || !widget.shadowRoot || !source) return false;
+      if (widget.shadowRoot.getElementById('skilly-launcher-label-override')) return true;
+      var style = document.createElement('style');
+      style.id = 'skilly-launcher-label-override';
+      style.textContent = source.textContent;
+      widget.shadowRoot.appendChild(style);
+      return true;
+    }
+
     var host = window.location.hostname;
     var isProductionMarketing = host === 'tryskilly.app' || host === 'www.tryskilly.app';
     if (!isProductionMarketing || !SKILLY_WEB_KEY) return;
@@ -31,14 +94,17 @@ const SKILLY_WEB_CORE_URL = import.meta.env.PUBLIC_SKILLY_WEB_CORE_URL || 'https
     script.dataset.skillyBackendUrl = SKILLY_WEB_BACKEND_URL;
     script.dataset.skillyCoreUrl = SKILLY_WEB_CORE_URL;
     var isPeople = window.location.pathname === '/' || window.location.pathname.startsWith('/people');
-    var isBuilders = window.location.pathname.startsWith('/builders');
     script.dataset.skillyAccent = isPeople ? '#ff6f3f' : '#f59e0b';
-    script.dataset.skillyLauncher = isBuilders
-      ? 'Ask Skilly about builders'
-      : isPeople
-        ? 'Ask Skilly about the app'
-        : 'Ask Skilly';
+    script.dataset.skillyLauncher = 'Ask Skilly anything';
     script.dataset.skillyLocale = 'en';
+    var observer = new MutationObserver(function () {
+      if (installLauncherLabelOverride()) observer.disconnect();
+    });
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+    script.addEventListener('load', function () {
+      if (installLauncherLabelOverride()) observer.disconnect();
+    });
     document.head.appendChild(script);
+    if (installLauncherLabelOverride()) observer.disconnect();
   })();
 </script>
