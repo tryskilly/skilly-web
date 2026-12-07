@@ -57,7 +57,7 @@ Build real 3D shapes using the five essential mesh editing operations. Here's ho
 
 ## Do it hands-free with Skilly
 
-Reading steps is one thing; doing them while the menus are in front of you is another. [Skilly](/) is a voice-first tutor for macOS: you ask out loud — "where's the core panel?" — and it answers while **pointing at the exact button**, watching your actual Blender window. It's the same Blender curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
+Reading steps is one thing; doing them while the menus are in front of you is another. Skilly, [an AI assistant for Blender](/blender/), is a voice-first tutor for macOS: you ask out loud — "where's the core panel?" — and it answers while **pointing at the exact button**, watching your actual Blender window. It never clicks, and it never moves your cursor. It's the same Blender curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
 
 ## Keep going
 

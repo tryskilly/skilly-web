@@ -2,6 +2,12 @@
 
 One dated entry per shipped change, newest first. Times are in Cairo (Africa/Cairo).
 
+## 2026-12-07
+
+- Homepage title is now "Skilly: voice AI helper that points at the right button" (55 characters). The H1 already starts with Skilly. Nav, footer, and learn breadcrumbs use "Skilly" as the homepage anchor.
+- Internal links from the Blender curriculum and the Subdivision Surface guide to `/blender/`, and from the screen-recording guide, Houdini Karma guide, screen-safety guide, and the Mac voice-assistant roundup to `/vs/clicky/`. Premiere and DaVinci how-tos already linked to their buyer pages.
+- Bevel guide title and description now lead with "Blender bevel modifier". The mid-article download (`learn_mid_article`) and the Limit Method stuck download (`learn_stuck`) were already in place, both linking to `/blender/`.
+
 ## 2026-11-02
 
 - CTR rewrite (titles, metas, opening answer) on `/learn/enable-screen-recording-permission-macos/` (16,135 impr / 38 clicks, GSC Jul 30–Oct 30), `/learn/chatgpt-screen-sharing-mac/` (4,846 / 36) and `/learn/houdini-karma-rendering/` (3,880 / 13). Also aligned Skilly claims on those pages with `seo/context.md` (points, not clicks; canonical trial line; Live Tutor privacy wording).

@@ -44,5 +44,14 @@ describe('marketing navigation architecture', () => {
     expect(nav).toContain('fixed right-3 top-[68px]');
     expect(nav).not.toContain('absolute right-[-2px]');
     expect(nav).not.toContain("href={isBuilderHome ? '#how' : '/#how'} class=\"inline-flex");
+    expect(nav).toContain('aria-label="Skilly"');
+    expect(nav).not.toContain('aria-label="Skilly home"');
+  });
+
+  test('names the homepage Skilly in the learn breadcrumb', () => {
+    const learn = readFileSync(join(root, 'src/layouts/LearnLayout.astro'), 'utf8');
+    expect(learn).toContain('name: \'Skilly\'');
+    expect(learn).toContain('>Skilly</a>');
+    expect(learn).not.toContain('>Home</a>');
   });
 });

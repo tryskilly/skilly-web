@@ -1,6 +1,6 @@
 ---
-title: "Blender Bevel Modifier: How to Add It (4.x and 5.x)"
-description: "Add the Bevel modifier in Blender 4.x and 5.x: Width, Segments, Limit Method, and what to fix when the bevel does not show or shades oddly."
+title: "Blender bevel modifier: how to add it (4.x and 5.x)"
+description: "Blender bevel modifier in 4.x and 5.x: set Width, Segments, and Limit Method, and fix a bevel that does not show or shades oddly."
 pubDate: 2026-04-27
 updatedDate: 2026-11-30
 author: "Mohamed Saleh Zaied"

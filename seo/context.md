@@ -47,7 +47,7 @@ The app bundle (`leanring-buddy/skills/` on github.com/tryskilly/skilly) ships *
 
 - People: anyone learning or stuck in a Mac app, especially creative tools (3D, motion, video, design). Sources: `public/products/skilly-people.md` ("Audience"), `src/data/skills.ts`.
 - Builders (B2B): SaaS teams that want voice onboarding and in-app guidance on their own web app. Sources: `public/products/skilly-builders.md`, https://tryskilly.app/builders/.
-- Positioning: Skilly isn't another tutorial video or chatbot. It's like an expert sitting next to you inside the app who sees your screen and points at the control. Sources: https://tryskilly.app/ (title "Skilly: Voice AI Tutor for Mac That Points at the Button", `src/pages/index.astro`), `src/pages/vs/clicky.astro`.
+- Positioning: Skilly isn't another tutorial video or chatbot. It's like an expert sitting next to you inside the app who sees your screen and points at the control. Sources: https://tryskilly.app/ (title "Skilly: voice AI helper that points at the right button", `src/pages/index.astro`), `src/pages/vs/clicky.astro`.
 
 ## Competitors
 
