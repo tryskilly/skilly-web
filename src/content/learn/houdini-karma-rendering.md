@@ -145,7 +145,7 @@ XPU supports MaterialX, USD Preview Surface, and Karma-specific nodes, while leg
 
 ## Do it hands-free with Skilly
 
-Reading steps is one thing; finding the right Solaris node while Houdini is open is another. [Skilly](/) is a voice-first tutor for macOS: ask “where do I add the USD Render ROP?” and get guidance against the Houdini window already on your screen. 15-minute trial, no card. The Houdini skill is coming soon.
+Reading steps is one thing; finding the right Solaris node while Houdini is open is another. [Skilly](/) is a voice-first tutor for macOS: ask “where do I add the USD Render ROP?” and it points at the control. It never clicks, and it never moves your cursor. 15-minute trial, no card. The Houdini skill is coming soon and is not bundled yet. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.
 
 ## Keep going
 

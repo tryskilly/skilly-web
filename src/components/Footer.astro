@@ -89,8 +89,10 @@ const footerGroups: FooterGroup[] = [
   <div class="mx-auto flex max-w-site flex-col gap-8">
     <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
       <div class="flex items-center gap-2.5">
-        <Logo size={20} variant="amber" alt="Skilly" />
-        <Wordmark size="sm" />
+        <a href="/" class="flex items-center gap-2.5" aria-label="Skilly">
+          <Logo size={20} variant="amber" alt="" />
+          <Wordmark size="sm" />
+        </a>
         <span class="footer-muted ml-2 text-[13px]">
           by
           <a href="https://moelabs.dev/" target="_blank" rel="noopener noreferrer" class="footer-link underline decoration-dashed underline-offset-2">moelabs.dev</a>

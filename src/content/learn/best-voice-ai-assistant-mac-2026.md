@@ -17,11 +17,11 @@ faq:
   - question: "How do these compare to Apple Intelligence and Siri?"
     answer: "Apple Intelligence (rolled out across macOS Sequoia and Tahoe) added voice-first features to Siri including ChatGPT integration, system-wide rewrites, and natural-language Spotlight. For general queries and OS-level tasks it's free and built-in — use it. But it doesn't watch your screen contextually for application-specific help, doesn't transcribe meetings, and isn't a dictation replacement at typing speed. The third-party tools cover those specific use cases better in 2026."
   - question: "Which has the best privacy posture?"
-    answer: "Superwhisper runs Whisper locally on your Mac, so audio never leaves your device by default — it's the privacy winner for dictation. Skilly only captures the screen during an active question (push-to-talk, not continuous), and audio/screen frames go to OpenAI Realtime per-question without server-side storage. Cluely and Rewind have continuous capture models that are fundamentally less private by design, regardless of what their privacy policy promises."
+    answer: "Superwhisper runs Whisper locally on your Mac, so audio never leaves your device by default — it's the privacy winner for dictation. Skilly captures the screen during an active question (hold Control+Option, or Live Tutor), not as a continuous recording, and audio and screen frames go to OpenAI while you are talking. Nothing is saved after the session. Cluely and Rewind have continuous capture models that are fundamentally less private by design, regardless of what their privacy policy promises."
   - question: "Which works offline?"
     answer: "Superwhisper is the only fully offline option — it bundles local Whisper models. Wispr Flow, Cluely, Rewind, Raycast AI, and Skilly all require a cloud connection for at least the AI inference step. Apple Intelligence runs locally for some features (system rewrites, summarization) and falls back to Apple's Private Cloud Compute or ChatGPT for harder queries."
   - question: "Are any of these open source?"
-    answer: "Skilly is open-source on GitHub (forked from Farza's Clicky project, MIT license — github.com/tryskilly/skilly). Natively is also open source (a Cluely-style meeting assistant). The rest — Wispr Flow, Superwhisper, Cluely, Rewind, Raycast AI, Granola — are closed-source commercial apps."
+    answer: "Skilly is open source under Apache-2.0 at github.com/tryskilly/skilly. The README says it is a fork of farzaa/clicky, which is MIT. Natively is also open source (a Cluely-style meeting assistant). The rest — Wispr Flow, Superwhisper, Cluely, Rewind, Raycast AI, Granola — are closed-source commercial apps."
   - question: "Which one should I try first if I'm not sure what I need?"
     answer: "Start with whichever has a free trial in your category. Most users find that voice AI splits cleanly into 'I want to type by talking' (try Superwhisper free tier or Wispr Flow's 14-day Pro trial), 'I want help during meetings' (try Granola free), 'I want to learn a new app' (try Skilly's 15-minute trial), or 'I want to remember everything' (try Rewind's free tier). Don't overthink it — these tools have minimal switching cost."
 relatedArticles: []
@@ -40,7 +40,7 @@ This guide groups voice AI for Mac by **what you're actually trying to do**. Pic
 | **Voice dictation** | Type by speaking, anywhere on macOS | Drafting docs, emails, code comments at speech speed |
 | **Meeting assistants** | Transcribe + suggest during calls | During Zoom/Meet/Teams calls |
 | **Passive recall** | Background screen + audio capture, searchable later | "What did I say in that meeting last Thursday?" |
-| **Voice tutors** | Live screen-aware help while you work | Stuck in Blender/Figma/Xcode, want to learn it |
+| **Voice tutors** | Live screen-aware help while you work | Stuck in Blender, Premiere Pro, or Figma, and want to learn it |
 
 Comparing Wispr Flow (dictation) to Cluely (meetings) is like comparing a keyboard to a microphone. Both involve voice. Different jobs.
 
@@ -115,14 +115,14 @@ Skilly is the category we built. There aren't many direct alternatives because t
 
 ### Skilly
 
-- **What it does**: You hold Control+Option, ask out loud ("how do I add a bevel to this cube?"), Skilly watches your screen via macOS ScreenCaptureKit, answers out loud, and points the cursor at exactly the button or menu you need. Live transcript streams beside the cursor.
+- **What it does**: You hold Control+Option, ask out loud ("how do I add a bevel to this cube?"), Skilly watches your screen via macOS ScreenCaptureKit, answers out loud, and points at the control. It never clicks, and it never moves your cursor. Live transcript streams beside the cursor.
 - **Price**: 15-minute trial, no card, then $19/month for 3 hours of live AI tutoring. Bring your own OpenAI key is $5/month plus your OpenAI usage. Open source on GitHub.
-- **Privacy**: Push-to-talk only — screen and audio are captured ONLY while you're holding the hotkey, not continuously. Frames go to OpenAI Realtime per-question; nothing stored server-side.
+- **Privacy**: Screen and audio are captured while you ask (hold Control+Option, or Live Tutor). Not a continuous recording. Frames go to OpenAI while you are talking; nothing is saved after the session.
 - **Strengths**: Voice-first, screen-aware, teaches step-by-step rather than doing things for you, works in any Mac app, open source
 - **Weaknesses**: macOS 14.2 or later, requires internet for the AI step, beta-stage, $19/mo is more than launchers but less than meeting tools
 - **Differentiator vs everything else**: it's the only one that combines "watches your screen" + "voice-first" + "teaches you to do the thing yourself rather than doing it for you"
 
-**Best for**: people learning Blender, Figma, Xcode, After Effects, or any complex Mac app where they keep Googling "how do I X in this app?"
+**Best for**: people learning Blender, Premiere Pro, DaVinci Resolve, After Effects, or Figma, or any Mac app where they keep looking up "how do I X in this app?"
 
 There's also **Apple Intelligence + ChatGPT** built into macOS 15+ for general voice queries — useful for free, but not screen-contextual or app-specific.
 
@@ -156,4 +156,4 @@ If a fact in this article contradicts what a vendor's site says today, the vendo
 
 ## Try the 15-minute trial
 
-If "voice tutor that watches your screen" is the category you're in — that's what we built. **15-minute trial, no card.**
+If "voice tutor that watches your screen" is the category you're in — that's what we built. **15-minute trial, no card.** Compared with Clicky on Windows, [Skilly vs Clicky](/vs/clicky/) is the Mac page: Skilly points at the control, and it never clicks.

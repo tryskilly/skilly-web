@@ -154,5 +154,42 @@ describe('buyer page internal links', () => {
     const bevel = read('src/content/learn/how-to-add-bevel-modifier-blender.md');
     expect(bevel).toContain('[AI help inside Premiere Pro](/premiere-pro/)');
     expect(bevel).toContain('[a Clicky alternative](/vs/clicky/)');
+    expect(bevel).toContain('title: "Blender bevel modifier: how to add it (4.x and 5.x)"');
+    expect(bevel.toLowerCase()).toContain('blender bevel modifier');
+  });
+
+  test('links blender lessons to the blender buyer page once', () => {
+    const lessons = [
+      'src/content/learn/blender-tutorial-for-beginners.md',
+      'src/content/learn/blender-3d-viewport-navigation.md',
+      'src/content/learn/blender-object-mode-and-the-scene-hierarchy.md',
+      'src/content/learn/blender-edit-mode-and-mesh-geometry.md',
+      'src/content/learn/blender-core-mesh-editing-tools.md',
+      'src/content/learn/blender-modifiers.md',
+      'src/content/learn/blender-materials-and-shading.md',
+      'src/content/learn/blender-lighting-and-rendering.md',
+      'src/content/learn/how-to-add-subdivision-surface-modifier-blender.md',
+    ];
+    for (const lesson of lessons) {
+      const source = read(lesson);
+      expect(source.match(/\]\(\/blender\/\)/g), lesson).toHaveLength(1);
+      expect(source, lesson).toContain('an AI assistant for Blender](/blender/)');
+    }
+  });
+
+  test('links general screen-tutor guides to the clicky comparison once', () => {
+    const guides = [
+      'src/content/learn/enable-screen-recording-permission-macos.md',
+      'src/content/learn/houdini-karma-rendering.md',
+      'src/content/learn/is-it-safe-to-let-ai-see-your-screen.md',
+      'src/content/learn/best-voice-ai-assistant-mac-2026.md',
+    ];
+    for (const guide of guides) {
+      expect(read(guide).match(/\]\(\/vs\/clicky\/\)/g), guide).toHaveLength(1);
+    }
+    expect(read('src/content/learn/enable-screen-recording-permission-macos.md')).toContain('[Skilly](/)');
+    expect(read('src/content/learn/houdini-karma-rendering.md')).toContain('coming soon');
+    expect(read('src/content/learn/best-voice-ai-assistant-mac-2026.md')).toContain('[Skilly vs Clicky](/vs/clicky/)');
+    expect(read('src/content/learn/best-voice-ai-assistant-mac-2026.md')).not.toMatch(/xcode/i);
   });
 });

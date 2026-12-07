@@ -113,7 +113,7 @@ Apple recommends granting Accessibility access only to apps you know and trust. 
 
 ## How this applies to Skilly
 
-Skilly uses screen context while you ask for help inside software. According to our current [privacy policy](/privacy/), Skilly does not keep a library of your screen captures or use them to train a Skilly model. The product sends the necessary session content through the OpenAI API, whose default API data controls are described above.
+[Skilly](/) uses screen context while you ask for help inside software. According to our current [privacy policy](/privacy/), Skilly does not keep a library of your screen captures or use them to train a Skilly model. The product sends the necessary session content through the OpenAI API, whose default API data controls are described above. If you are comparing screen tutors, [a Clicky alternative](/vs/clicky/) is the Mac page: Skilly points at the control, and it never clicks.
 
 That distinction matters: our product can avoid persisting a screenshot while an infrastructure provider still applies its documented abuse-monitoring policy. We would rather state both facts than compress them into a vague “completely private” claim.
 

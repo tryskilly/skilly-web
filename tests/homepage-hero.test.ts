@@ -8,6 +8,13 @@ const short = readFileSync(join(root, 'src/components/HeroShort.astro'), 'utf8')
 const nextStep = readFileSync(join(root, 'src/components/NonMacNextStep.astro'), 'utf8');
 
 describe('homepage hero', () => {
+  test('leads the title and H1 with Skilly', () => {
+    expect(page).toContain('title="Skilly: voice AI helper that points at the right button"');
+    const h1 = page.slice(page.indexOf('<h1'), page.indexOf('</h1>'));
+    expect(h1).toContain('Skilly');
+    expect('Skilly: voice AI helper that points at the right button'.length).toBeLessThanOrEqual(60);
+  });
+
   test('keeps one download CTA above the fold with the trial line and Mac note', () => {
     const hero = page.slice(page.indexOf('class="people-hero'), page.indexOf('id="how"'));
 
