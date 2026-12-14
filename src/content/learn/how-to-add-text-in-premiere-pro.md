@@ -143,3 +143,4 @@ Skilly doesn't edit your project. It shows you where things are, so the next tim
 - [Premiere Pro audio and titles](/learn/premiere-pro-audio-and-titles/): mix your sound and add titles in the same pass.
 - [Premiere Pro effects and color grading](/learn/premiere-pro-effects-and-color-grading/): more Effect Controls and keyframes.
 - [Premiere Pro tutorial for beginners](/learn/premiere-pro-tutorial-for-beginners/): the full beginner curriculum, start to finish.
+- [How to crop video in Premiere Pro](/learn/how-to-crop-video-in-premiere-pro/): trim the edges of a clip, or reframe the sequence to vertical.

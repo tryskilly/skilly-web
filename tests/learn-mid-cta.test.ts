@@ -101,6 +101,7 @@ describe('learn mid-article CTA', () => {
       'enable-screen-recording-permission-macos.md',
       'figma-canvas-and-navigation.md',
       'how-to-add-bevel-modifier-blender.md',
+      'how-to-crop-video-in-premiere-pro.md',
     ]);
   });
 });
