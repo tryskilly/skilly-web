@@ -23,6 +23,8 @@ export interface AppBuyerPage {
   skillFileLabel: string;
   /** A spoken question plus the control the skill says to point at. */
   moment: string;
+  /** Optional written how-to, linked once from the app page. */
+  writtenGuide?: { lead: string; href: string; label: string };
   faqs: BuyerFaq[];
 }
 
@@ -111,6 +113,11 @@ export const appBuyerPages: AppBuyerPage[] = [
     ],
     skillFileHref: 'https://github.com/tryskilly/skilly/blob/main/skills/premiere-pro-basics/SKILL.md',
     skillFileLabel: 'Premiere Pro Basics skill',
+    writtenGuide: {
+      lead: 'For the crop itself, follow',
+      href: '/learn/how-to-crop-video-in-premiere-pro/',
+      label: 'how to crop video in Premiere Pro',
+    },
     moment: 'Ask “where are the Source Monitor and the Timeline?” and Skilly points at those panels.',
     faqs: [
       {

@@ -28,6 +28,8 @@ Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [AI for 
 6. **[Audio and Titles](/learn/premiere-pro-audio-and-titles/)** — Mix audio tracks and add text titles to your sequence.
 7. **[Export](/learn/premiere-pro-export/)** — Render your finished edit and export it for delivery.
 
+Cropping a clip, or turning the sequence vertical, has its own walkthrough: [how to crop video in Premiere Pro](/learn/how-to-crop-video-in-premiere-pro/).
+
 ## How to use this
 
 Work top to bottom — each lesson builds on the last — or jump straight to what you're stuck on. Every page lists what you'll do, the exact menus and shortcuts, and the common mistakes to avoid.

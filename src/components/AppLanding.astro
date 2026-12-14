@@ -133,6 +133,18 @@ const faqSchema = buyer
             <ol class="mt-4 list-decimal space-y-1 pl-5 text-[15px] leading-relaxed text-gray-700">
               {buyer.stages.map((stage) => <li>{stage}</li>)}
             </ol>
+            {buyer.writtenGuide && (
+              <p class="mt-4 text-[15px] leading-relaxed text-gray-700">
+                {buyer.writtenGuide.lead}{' '}
+                <a
+                  href={buyer.writtenGuide.href}
+                  data-ph-event="web_learn_related_clicked"
+                  data-ph-prop-location={location}
+                  data-ph-prop-target-article={buyer.writtenGuide.href.replace(/^\/learn\//, '').replace(/\/$/, '')}
+                  class="font-medium text-gray-900 underline underline-offset-2"
+                >{buyer.writtenGuide.label}</a>.
+              </p>
+            )}
             <p class="mt-4 text-[15px] leading-relaxed text-gray-700">{buyer.moment}</p>
             <p class="mt-3 text-[15px] leading-relaxed text-gray-600">
               Source:

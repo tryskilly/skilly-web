@@ -56,6 +56,8 @@ Apply visual effects to clips and perform basic color correction with Lumetri Co
 - Understand **keyframing**: click the stopwatch icon next to any parameter to enable keyframing, then move the playhead and change the value to create animation
 - Apply **Enhance Speech** (AI audio cleanup) from the Essential Sound panel: tag a dialogue clip as Dialogue type, then click Enhance Speech
 
+Cropping a clip is a different effect from Warp Stabilizer. The path is **Video Effects > Transform > Crop**, and the steps, including a 9:16 sequence, are in [how to crop video in Premiere Pro](/learn/how-to-crop-video-in-premiere-pro/).
+
 ## Do it hands-free with Skilly
 
 Reading steps is one thing; doing them while the menus are in front of you is another. [AI for Premiere Pro](/premiere-pro/) is a voice-first tutor for macOS: you ask out loud — "where's the effects panel?" — and it answers while **pointing at the exact button**, watching your actual Premiere Pro window. It's the same Premiere Pro curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
