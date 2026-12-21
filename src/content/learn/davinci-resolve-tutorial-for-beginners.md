@@ -2,7 +2,7 @@
 title: "DaVinci Resolve Tutorial for Beginners"
 description: "A free, step-by-step DaVinci Resolve curriculum for macOS beginners — 7 lessons from interface basics to deliver and export."
 pubDate: 2026-06-29
-updatedDate: 2026-06-29
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: tutorial
 tags:
@@ -17,7 +17,7 @@ relatedArticles: []
 
 Learning **DaVinci Resolve** from scratch on a Mac? This is the full beginner curriculum — 7 hands-on lessons (about 7 hours total), in the order that actually makes sense, from the interface to deliver and export.
 
-Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [AI for DaVinci Resolve](/davinci-resolve/) teaches this exact curriculum live — a voice tutor that watches your DaVinci Resolve window and points at the control. It never clicks, and it never moves your cursor. 15-minute trial, no card.
+Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [AI for DaVinci Resolve](/davinci-resolve/) teaches this exact curriculum live — a voice tutor that watches your DaVinci Resolve window and points at the control. [Skilly](/) never clicks, and it never moves your cursor. 15-minute trial, no card. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.
 
 ## The DaVinci Resolve curriculum
 

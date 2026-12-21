@@ -2,7 +2,7 @@
 title: "AI Tutor That Sees Your Screen: 2026 Guide"
 description: "A screen-aware AI assistant, compared with other tutors that see your screen. Pointing, voice, privacy, app support, and price."
 pubDate: 2026-08-04
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: comparison
 tags:
@@ -112,7 +112,7 @@ Built-in skills cover Premiere Pro, DaVinci Resolve, After Effects, Blender and 
 - [an AI assistant for Blender](/blender/) — "Where do I add a Bevel modifier?"
 - [a Figma AI assistant](/figma/) — "How do I add auto layout to this frame?"
 
-Each question is a task that app's bundled skill teaches. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison: Skilly points at the control, and it never clicks.
+Each question is a task that app's bundled skill teaches. [Skilly](/) is the Mac tutor behind those pages. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison: Skilly points at the control, and it never clicks.
 
 ## Screen-aware tutor versus a general chatbot
 

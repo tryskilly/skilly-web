@@ -2,7 +2,7 @@
 title: "Blender tutorial for beginners (free curriculum)"
 description: "A free, step-by-step Blender curriculum for macOS beginners — 7 lessons from interface basics to lighting and rendering."
 pubDate: 2026-06-29
-updatedDate: 2026-11-30
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: tutorial
 tags:
@@ -17,7 +17,7 @@ relatedArticles:
 
 Learning **Blender** from scratch on a Mac? This is the full beginner curriculum — 7 hands-on lessons (about 8 hours total), in the order that actually makes sense, from the interface to lighting and rendering.
 
-Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [an AI assistant for Blender](/blender/) teaches this exact curriculum live. Skilly watches your Blender window and points at the control. It never clicks, and it never moves your cursor. 15-minute trial, no card.
+Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [an AI assistant for Blender](/blender/) teaches this exact curriculum live. [Skilly](/) watches your Blender window and points at the control. It never clicks, and it never moves your cursor. 15-minute trial, no card. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.
 
 ## The Blender curriculum
 

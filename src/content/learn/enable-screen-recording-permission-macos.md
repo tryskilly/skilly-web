@@ -2,7 +2,7 @@
 title: "How to Allow Screen Recording on Mac (Tahoe & Sequoia)"
 description: "System Settings → Privacy & Security → Screen & System Audio Recording: turn the app on, then quit and reopen it. App not listed? Add it with the + button."
 pubDate: 2026-04-27
-updatedDate: 2026-08-04
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: how-to
 tags:
@@ -135,4 +135,4 @@ If you want the technical detail, the macOS API Skilly uses is `ScreenCaptureKit
 
 ## Try Skilly
 
-[Skilly](/) is the AI tutor that needs the screen recording permission you just set up. Ask out loud, and it sees your Mac screen, answers out loud, and points at the button or menu to use next. It never clicks, and it never moves your cursor. It needs macOS 14.2 or later. 15-minute trial, no card. Then $19/month hosted, or $5/month plus your own OpenAI usage. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison. The [setup guide](/download/) walks through opening the download and granting microphone, screen recording, screen content, and accessibility. To paste that key, or to tell a finished trial from an empty OpenAI balance, use the [Skilly OpenAI API key setup](/learn/skilly-openai-key-setup/).
+[Skilly](/) is the AI tutor that needs the screen recording permission you just set up. Ask out loud, and it sees your Mac screen, answers out loud, and points at the button or menu to use next. It never clicks, and it never moves your cursor. It needs macOS 14.2 or later. 15-minute trial, no card. Then $19/month hosted, or $5/month plus your own OpenAI usage. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison. When the window in front of you is Blender, [an AI assistant for Blender](/blender/) is the page for that app. The [setup guide](/download/) walks through opening the download and granting microphone, screen recording, screen content, and accessibility. To paste that key, or to tell a finished trial from an empty OpenAI balance, use the [Skilly OpenAI API key setup](/learn/skilly-openai-key-setup/).

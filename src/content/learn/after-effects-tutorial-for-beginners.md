@@ -2,7 +2,7 @@
 title: "After Effects Tutorial for Beginners"
 description: "A free, step-by-step After Effects curriculum for macOS beginners — 7 lessons from interface basics to rendering and export."
 pubDate: 2026-06-29
-updatedDate: 2026-06-29
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: tutorial
 tags:
@@ -16,7 +16,7 @@ relatedArticles: []
 
 Learning **After Effects** from scratch on a Mac? This is the full beginner curriculum — 7 hands-on lessons (about 6 hours total), in the order that actually makes sense, from the interface to rendering and export.
 
-Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [AI for After Effects](/after-effects/) teaches this exact curriculum live — a voice tutor that watches your After Effects window and points at the control. It never clicks, and it never moves your cursor. 15-minute trial, no card.
+Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [AI for After Effects](/after-effects/) teaches this exact curriculum live — a voice tutor that watches your After Effects window and points at the control. [Skilly](/) never clicks, and it never moves your cursor. 15-minute trial, no card. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.
 
 ## The After Effects curriculum
 
