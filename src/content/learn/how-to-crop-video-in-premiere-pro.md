@@ -138,7 +138,7 @@ One clip, not the whole timeline: apply **Video Effects > Transform > Auto Refra
 
 The path is short until the Effects panel is a tab you can't find, or the Program Monitor is showing Scale handles.
 
-[AI for Premiere Pro](/premiere-pro/) is the voice tutor for this app. Hold **Control+Option** and ask out loud, something like "where's the Crop effect?" [Skilly](/) looks at your Premiere window, answers in voice, and points at the control. It never clicks, and it never moves your cursor. Premiere Pro is one of the bundled skills. 15-minute trial, no card. macOS 14.2 or later. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.
+[AI for Premiere Pro](/premiere-pro/) is the voice tutor for this app. Hold **Control+Option** and ask out loud, something like "where's the Crop effect?" [Skilly](/) looks at your Premiere window, answers in voice, and points at the control. It never clicks, and it never moves your cursor. Premiere Pro is one of the bundled skills. 15-minute trial, no card. macOS 14.2 or later. Clicky users coming from Windows can read the [Clicky alternative for Mac](/vs/clicky/).
 
 Worth asking while the panels are open:
 

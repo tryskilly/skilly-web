@@ -152,6 +152,6 @@ If you want to add subdivision AND sculpt the resulting surface, use the **Multi
 
 ## Stop Googling Blender shortcuts every five minutes
 
-The Subdivision Surface controls are easy to miss while you are modeling. [Skilly](/), [an AI assistant for Blender](/blender/), watches your Blender window, hears your question, and points at the slider or button. It never clicks, and it never moves your cursor. **15-minute trial, no card.** If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.
+The Subdivision Surface controls are easy to miss while you are modeling. [Skilly](/), [an AI assistant for Blender](/blender/), watches your Blender window, hears your question, and points at the slider or button. It never clicks, and it never moves your cursor. **15-minute trial, no card.** Clicky is a Windows tutor; the Mac comparison is [Skilly vs Clicky](/vs/clicky/).
 
 Continue with the complete [Blender modifiers beginner lesson](/learn/blender-modifiers/) or follow the full [Blender beginner curriculum](/learn/blender-tutorial-for-beginners/).

@@ -134,7 +134,7 @@ Captions deserve their own walkthrough, and we'll cover them in a separate guide
 
 Reading steps is fine until you're staring at Premiere and can't find the panel the guide is talking about. That's where [AI for Premiere Pro](/premiere-pro/) helps.
 
-[Skilly](/) is a voice tutor for Mac. Hold **Control+Option** and ask out loud, something like *"where do I change the font on this text?"* Skilly looks at your Premiere Pro window, answers in voice, and **points at the exact control** on your screen. It never clicks, and it never moves your cursor. Premiere Pro is one of Skilly's built-in skills, and it switches on when Premiere is the app in front. 15-minute trial, no card. If you have used Clicky on Windows, [a Clicky alternative](/vs/clicky/) is the Mac comparison.
+[Skilly](/) is a voice tutor for Mac. Hold **Control+Option** and ask out loud, something like *"where do I change the font on this text?"* Skilly looks at your Premiere Pro window, answers in voice, and **points at the exact control** on your screen. It never clicks, and it never moves your cursor. Premiere Pro is one of Skilly's built-in skills, and it switches on when Premiere is the app in front. 15-minute trial, no card. If a Clicky tutorial assumes Windows, the Mac write-up is [Skilly vs Clicky](/vs/clicky/).
 
 A few questions worth asking it while you work through this guide:
 

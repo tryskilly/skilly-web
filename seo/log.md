@@ -5,7 +5,7 @@ One dated entry per shipped change, newest first. Times are in Cairo (Africa/Cai
 ## 2026-12-21
 
 - Refreshed `/learn/chatgpt-screen-sharing-mac/` for "how to share screen with chatgpt on mac". Title and H1 now match the query. Opening answer covers Appshots, Classic Take Screenshot, and the missing desktop Voice Share Screen control. Steps checked against OpenAI Voice, Appshots, Classic screenshots, Skydive, and Apple Screen & System Audio Recording docs.
-- Added missing homepage, Clicky-alternative, and Blender links on high-traffic Learn guides, without duplicating existing buyer-page links. Added a mid-article trial CTA on the Premiere add-text guide and the Blender learning-roadmap guide, which had no clear trial line.
+- Added missing homepage, Clicky-alternative, and Blender links on high-traffic Learn guides, without duplicating existing buyer-page links. Clicky anchors vary by page, and the copied sentence was left off the beginner curricula. Added a mid-article trial CTA on the Premiere add-text guide and the Blender learning-roadmap guide, which had no clear trial line.
 
 ## 2026-12-07
 
