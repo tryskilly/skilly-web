@@ -2,7 +2,7 @@
 title: "Best Voice AI Assistants for Mac in 2026"
 description: "Compare voice AI assistants for Mac by use case, privacy, app support, and price, including dictation, meetings, recall, and tutoring."
 pubDate: 2026-04-27
-updatedDate: 2026-04-27
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: comparison
 tags:
@@ -156,4 +156,4 @@ If a fact in this article contradicts what a vendor's site says today, the vendo
 
 ## Try the 15-minute trial
 
-If "voice tutor that watches your screen" is the category you're in — that's what we built. **15-minute trial, no card.** Compared with Clicky on Windows, [Skilly vs Clicky](/vs/clicky/) is the Mac page: Skilly points at the control, and it never clicks.
+If "voice tutor that watches your screen" is the category you're in — that's what we built. [Skilly](/) points at the control, and it never clicks. **15-minute trial, no card.** Compared with Clicky on Windows, [Skilly vs Clicky](/vs/clicky/) is the Mac page.

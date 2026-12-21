@@ -2,7 +2,7 @@
 title: "How to Add Text in Premiere Pro (Step by Step)"
 description: "Add text in Premiere Pro with the Type tool, style it in the Properties panel, set its timing, use title templates and lower thirds, and animate it."
 pubDate: 2026-10-28
-updatedDate: 2026-10-28
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: how-to
 tags:
@@ -47,6 +47,10 @@ relatedArticles:
   - premiere-pro-effects-and-color-grading
   - premiere-pro-tutorial-for-beginners
   - how-to-add-text-in-davinci-resolve
+midCta:
+  moment: "Can't find the Type tool? Ask \"where's the Type tool?\" and Skilly points at the T icon in the toolbar."
+  landerHref: "/premiere-pro/"
+  landerLabel: "AI for Premiere Pro"
 ---
 
 To add text in Premiere Pro, pick the **Type tool** (press **T**), click in the **Program Monitor**, and type. Premiere drops a text clip on a video track above your footage, and you style it in the **Properties panel** (Window > Properties). Drag the clip's edges in the Timeline to set how long it stays on screen.
@@ -59,6 +63,9 @@ That covers most people. The rest of this guide goes through styling, timing, ti
 
 1. **Put the playhead where the text should start.** Open your sequence and move the playhead in the Timeline to the moment you want the text to appear.
 2. **Select the Type tool.** It's the **T** icon in the toolbar. You can also press **T**.
+
+<!-- skilly-mid-cta -->
+
 3. **Click in the Program Monitor and type.** Click once for a single line, or click and drag to draw a text box that wraps. A text clip appears on a video track above your footage in the Timeline.
 4. **Switch back to the Selection tool** when you're done typing, so your next click doesn't start a new text layer.
 5. **Open the Properties panel** (Window > Properties) with the text clip selected. You can also right-click the text in the Program Monitor and choose **Edit Properties**.
@@ -127,7 +134,7 @@ Captions deserve their own walkthrough, and we'll cover them in a separate guide
 
 Reading steps is fine until you're staring at Premiere and can't find the panel the guide is talking about. That's where [AI for Premiere Pro](/premiere-pro/) helps.
 
-Skilly is a voice tutor for Mac. Hold **Control+Option** and ask out loud, something like *"where do I change the font on this text?"* Skilly looks at your Premiere Pro window, answers in voice, and **points at the exact control** on your screen. Premiere Pro is one of Skilly's built-in skills, and it switches on when Premiere is the app in front.
+[Skilly](/) is a voice tutor for Mac. Hold **Control+Option** and ask out loud, something like *"where do I change the font on this text?"* Skilly looks at your Premiere Pro window, answers in voice, and **points at the exact control** on your screen. It never clicks, and it never moves your cursor. Premiere Pro is one of Skilly's built-in skills, and it switches on when Premiere is the app in front. 15-minute trial, no card. If a Clicky tutorial assumes Windows, the Mac write-up is [Skilly vs Clicky](/vs/clicky/).
 
 A few questions worth asking it while you work through this guide:
 

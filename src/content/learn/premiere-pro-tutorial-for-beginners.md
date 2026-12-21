@@ -2,7 +2,7 @@
 title: "Premiere Pro tutorial for beginners (free curriculum)"
 description: "A free, step-by-step Premiere Pro curriculum for macOS beginners — 7 lessons from interface basics to export."
 pubDate: 2026-06-29
-updatedDate: 2026-06-29
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: tutorial
 tags:
@@ -16,7 +16,7 @@ relatedArticles: []
 
 Learning **Premiere Pro** from scratch on a Mac? This is the full beginner curriculum — 7 hands-on lessons (about 6 hours total), in the order that actually makes sense, from the interface to export.
 
-Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [AI for Premiere Pro](/premiere-pro/) teaches this exact curriculum live — a voice tutor that watches your Premiere Pro window and points at the control. It never clicks, and it never moves your cursor. 15-minute trial, no card.
+Each lesson is a real, do-it-yourself walkthrough. For hands-free help, [AI for Premiere Pro](/premiere-pro/) teaches this exact curriculum live — a voice tutor that watches your Premiere Pro window and points at the control. [Skilly](/) never clicks, and it never moves your cursor. 15-minute trial, no card.
 
 ## The Premiere Pro curriculum
 

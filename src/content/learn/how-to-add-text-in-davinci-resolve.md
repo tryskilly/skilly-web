@@ -2,7 +2,7 @@
 title: "How to Add Text in DaVinci Resolve (Step by Step)"
 description: "Add text in DaVinci Resolve from Effects > Titles, type in the Inspector, style font, size, and color, then trim the clip so it stays on screen."
 pubDate: 2026-10-29
-updatedDate: 2026-10-29
+updatedDate: 2026-12-21
 author: "Mohamed Saleh Zaied"
 category: how-to
 tags:
@@ -163,7 +163,7 @@ A Text title will not export as an SRT, and a subtitle will not give you a desig
 
 Reading steps is fine until you are staring at Resolve and the Titles bin is not where the guide said it was. That is where [AI for DaVinci Resolve](/davinci-resolve/) helps.
 
-Skilly is a voice tutor for Mac. Hold **Control+Option** and ask out loud, something like *"where's the Titles panel?"* Skilly looks at your DaVinci Resolve window, answers in voice, and **points at the exact control** on your screen. DaVinci Resolve is one of Skilly's built-in skills, and it switches on when Resolve is the app in front.
+[Skilly](/) is a voice tutor for Mac. Hold **Control+Option** and ask out loud, something like *"where's the Titles panel?"* Skilly looks at your DaVinci Resolve window, answers in voice, and **points at the exact control** on your screen. It never clicks, and it never moves your cursor. DaVinci Resolve is one of Skilly's built-in skills, and it switches on when Resolve is the app in front. For the Windows Clicky comparison, see [how Skilly differs from Clicky](/vs/clicky/).
 
 A few questions worth asking while you work through this guide:
 
