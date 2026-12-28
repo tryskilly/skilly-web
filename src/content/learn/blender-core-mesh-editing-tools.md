@@ -2,7 +2,7 @@
 title: "Blender Core Mesh Editing Tools (beginner guide)"
 description: "Build real 3D shapes using the five essential mesh editing operations. — step-by-step on Mac."
 pubDate: 2026-06-29
-updatedDate: 2026-11-30
+updatedDate: 2026-12-28
 author: "Mohamed Saleh Zaied"
 category: how-to
 series: "Blender"
@@ -57,7 +57,7 @@ Build real 3D shapes using the five essential mesh editing operations. Here's ho
 
 ## Do it hands-free with Skilly
 
-Reading steps is one thing; doing them while the menus are in front of you is another. Skilly, [an AI assistant for Blender](/blender/), is a voice-first tutor for macOS: you ask out loud — "where's the core panel?" — and it answers while **pointing at the exact button**, watching your actual Blender window. It never clicks, and it never moves your cursor. It's the same Blender curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
+Ctrl+B is easy to remember and easy to lose in the toolbar. With an edge selected, [an AI assistant for Blender](/blender/) can point at Bevel so you can set Width yourself. Skilly never clicks. 15-minute trial, no card.
 
 ## Keep going
 

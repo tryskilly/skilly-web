@@ -50,12 +50,12 @@ const priceAnswer =
 export const appBuyerPages: AppBuyerPage[] = [
   {
     slug: 'blender',
-    pageTitle: 'Blender AI assistant for Mac | Skilly',
+    pageTitle: 'Blender AI assistant that points | Skilly',
     description:
-      'AI for Blender when a menu hides the control. Ask out loud and Skilly points at it. It never clicks. 15-minute trial, no card. macOS 14.2 or later.',
-    h1: 'Blender AI assistant that points at the control',
+      'Blender AI assistant for Mac. AI for Blender when a menu hides the control. Ask out loud and Skilly points at it. It never clicks. 15-minute trial, no card.',
+    h1: 'Blender AI assistant for Mac that points at the control',
     intro:
-      'AI for Blender when the interface is dense and the control is already on screen. Ask out loud. Skilly points at it. It never clicks, and it never moves your cursor.',
+      'This Blender AI assistant is for the moment the control is already on screen and you cannot find it. Ask out loud. Skilly points at it. It never clicks, and it never moves your cursor.',
     tutorHeading: 'An AI tutor for Blender',
     tutorParagraphs: [
       'The bundled skill is Blender Fundamentals. It teaches the Blender 4.x and 5.x interface, and it is written to point at the element on screen instead of describing a menu you cannot see.',
@@ -75,6 +75,11 @@ export const appBuyerPages: AppBuyerPage[] = [
     moment:
       'Ask “where do I add a Bevel modifier?” and Skilly points at the wrench icon in the Properties Editor, then at Add Modifier.',
     faqs: [
+      {
+        question: 'Is Skilly a Blender AI assistant?',
+        answer:
+          'Yes. Skilly is a Blender AI assistant for Mac. You ask out loud, it looks at your Blender window, and it points at the control that stage names, such as the mode selector or the Modifier Properties wrench. It never clicks, and it never moves your cursor.',
+      },
       {
         question: 'What does Skilly do in Blender?',
         answer:

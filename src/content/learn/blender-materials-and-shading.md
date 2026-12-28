@@ -2,7 +2,7 @@
 title: "Blender Materials and Shading (beginner guide)"
 description: "Give the mesh a surface appearance using the Principled BSDF shader and the Shader Editor. — step-by-step on Mac."
 pubDate: 2026-06-29
-updatedDate: 2026-06-29
+updatedDate: 2026-12-28
 author: "Mohamed Saleh Zaied"
 category: how-to
 series: "Blender"
@@ -70,7 +70,7 @@ Give the mesh a surface appearance using the Principled BSDF shader and the Shad
 
 ## Do it hands-free with Skilly
 
-Reading steps is one thing; doing them while the menus are in front of you is another. Skilly, [an AI assistant for Blender](/blender/), is a voice-first tutor for macOS: you ask out loud — "where's the materials panel?" — and it answers while **pointing at the exact button**, watching your actual Blender window. It never clicks, and it never moves your cursor. It's the same Blender curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
+The Principled BSDF lives on a tab that looks like a sphere. If Material Properties is not obvious, ask [an AI assistant for Blender](/blender/) and it points at that tab. You change the color. 15-minute trial, no card.
 
 ## Keep going
 

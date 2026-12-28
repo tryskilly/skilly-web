@@ -2,7 +2,7 @@
 title: "Blender 3D Viewport Navigation (beginner guide)"
 description: "Learn to move around the 3D Viewport — the foundation for everything that follows. — step-by-step on Mac."
 pubDate: 2026-06-29
-updatedDate: 2026-11-02
+updatedDate: 2026-12-28
 author: "Mohamed Saleh Zaied"
 category: how-to
 series: "Blender"
@@ -65,7 +65,7 @@ Learn to move around the 3D Viewport — the foundation for everything that foll
 
 ## Do it hands-free with Skilly
 
-Reading steps is one thing; doing them while the menus are in front of you is another. Skilly, [an AI assistant for Blender](/blender/), is a voice-first tutor for macOS: you ask out loud — "where's the 3d panel?" — and it answers while **pointing at the exact button**, watching your actual Blender window. It never clicks, and it never moves your cursor. It's the same Blender curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
+Orbiting feels automatic until Home or the backtick pie menu does nothing. Ask [an AI assistant for Blender](/blender/) where that control lives, and Skilly points at it in your Blender window. It never clicks, and it never moves your cursor. 15-minute trial, no card.
 
 ## Keep going
 

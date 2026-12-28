@@ -2,7 +2,7 @@
 title: "How to add a Subdivision Surface modifier in Blender (5.1)"
 description: "Smooth a low-poly mesh with Subdivision Surface in Blender 5.1. Learn Ctrl+1, Catmull-Clark vs Simple, and practical viewport and render levels."
 pubDate: 2026-04-27
-updatedDate: 2026-12-21
+updatedDate: 2026-12-28
 author: "Mohamed Saleh Zaied"
 category: how-to
 tags:
@@ -152,6 +152,6 @@ If you want to add subdivision AND sculpt the resulting surface, use the **Multi
 
 ## Stop Googling Blender shortcuts every five minutes
 
-The Subdivision Surface controls are easy to miss while you are modeling. [Skilly](/), [an AI assistant for Blender](/blender/), watches your Blender window, hears your question, and points at the slider or button. It never clicks, and it never moves your cursor. **15-minute trial, no card.** Clicky is a Windows tutor; the Mac comparison is [Skilly vs Clicky](/vs/clicky/).
+Levels Viewport is easy to miss while you are modeling. Ask [an AI assistant for Blender](/blender/) and it points at that slider in your Blender window. [Skilly](/) never clicks, and it never moves your cursor. **15-minute trial, no card.** The Mac comparison with Clicky is [Skilly vs Clicky](/vs/clicky/).
 
 Continue with the complete [Blender modifiers beginner lesson](/learn/blender-modifiers/) or follow the full [Blender beginner curriculum](/learn/blender-tutorial-for-beginners/).
