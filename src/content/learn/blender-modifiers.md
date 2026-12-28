@@ -2,7 +2,7 @@
 title: "Blender Modifiers (beginner guide)"
 description: "Apply non-destructive operations that reshape the mesh without permanently changing the underlying geometry. — step-by-step on Mac."
 pubDate: 2026-06-29
-updatedDate: 2026-08-02
+updatedDate: 2026-12-28
 author: "Mohamed Saleh Zaied"
 category: how-to
 series: "Blender"
@@ -63,7 +63,7 @@ Apply non-destructive operations that reshape the mesh without permanently chang
 
 ## Do it hands-free with Skilly
 
-Reading steps is one thing; doing them while the menus are in front of you is another. Skilly, [an AI assistant for Blender](/blender/), is a voice-first tutor for macOS: you ask out loud — "where's the modifiers panel?" — and it answers while **pointing at the exact button**, watching your actual Blender window. It never clicks, and it never moves your cursor. It's the same Blender curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
+Add Modifier is a small button on the wrench tab. When the stack is empty and you cannot find it, [an AI assistant for Blender](/blender/) points at Add Modifier. It never clicks, and it never moves your cursor. 15-minute trial, no card.
 
 ## Keep going
 

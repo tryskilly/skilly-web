@@ -2,6 +2,12 @@
 
 One dated entry per shipped change, newest first. Times are in Cairo (Africa/Cairo).
 
+## 2026-12-28
+
+- Refreshed `/blender/` title, H1, description, intro, and FAQ around "Blender AI assistant". Varied the `/blender/` links on the Blender curriculum lessons, the bevel guide, and the Subdivision Surface guide. Existing trial CTAs stayed in place.
+- Refreshed `/vs/clicky/` for "clicky alternative": title, H1, description, opening answer, comparison section, FAQ, and trial CTA. Clicky and HeyClicky notes stay limited to the linked sources already used on the page.
+- Rewrote `/learn/davinci-resolve-deliver-and-export/` for "davinci resolve export". Steps now follow Blackmagic's Resolve 20 guides: Deliver is Shift+8, then preset, file name and location, Add to Render Queue, Start Render. Added a mid-article trial CTA and a link to `/davinci-resolve/`.
+
 ## 2026-12-21
 
 - Refreshed `/learn/chatgpt-screen-sharing-mac/` for "how to share screen with chatgpt on mac". Title and H1 now match the query. Opening answer covers Appshots, Classic Take Screenshot, and the missing desktop Voice Share Screen control. Steps checked against OpenAI Voice, Appshots, Classic screenshots, Skydive, and Apple Screen & System Audio Recording docs.

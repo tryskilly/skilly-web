@@ -2,7 +2,7 @@
 title: "Blender Edit Mode and Mesh Geometry"
 description: "Cross the critical threshold from moving objects to editing their geometry. — step-by-step on Mac."
 pubDate: 2026-06-29
-updatedDate: 2026-06-29
+updatedDate: 2026-12-28
 author: "Mohamed Saleh Zaied"
 category: how-to
 series: "Blender"
@@ -67,7 +67,7 @@ Cross the critical threshold from moving objects to editing their geometry. Here
 
 ## Do it hands-free with Skilly
 
-Reading steps is one thing; doing them while the menus are in front of you is another. Skilly, [an AI assistant for Blender](/blender/), is a voice-first tutor for macOS: you ask out loud — "where's the edit panel?" — and it answers while **pointing at the exact button**, watching your actual Blender window. It never clicks, and it never moves your cursor. It's the same Blender curriculum these lessons come from, taught live instead of read. 15-minute trial, no card.
+Tab is the whole lesson until Edit Mode will not start. Ask [an AI assistant for Blender](/blender/) and it points at the mode selector in the viewport header, then you press it. It never clicks, and it never moves your cursor. 15-minute trial, no card.
 
 ## Keep going
 

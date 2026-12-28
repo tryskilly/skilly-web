@@ -76,7 +76,7 @@ describe('clicky alternative page', () => {
     expect(title.length).toBeLessThanOrEqual(60);
     expect(description.length).toBeGreaterThanOrEqual(50);
     expect(description.length).toBeLessThanOrEqual(160);
-    expect(clicky).toMatch(/<h1[^>]*>\s*Clicky alternative\s*<\/h1>/);
+    expect(clicky).toMatch(/<h1[^>]*>\s*Clicky alternative for Mac\s*<\/h1>/);
   });
 
   test('links the allowed sources and the creative-app landers', () => {
